@@ -10,8 +10,7 @@ import java.util.Set;
 public class Main {
     private static final Scanner scanner = new Scanner(System.in);
 
-    // ==================== ВВОД ====================
-
+    //ввод
     private static int readInt(String prompt) {
         while (true) {
             System.out.print(prompt);
@@ -123,8 +122,7 @@ public class Main {
         else              System.out.println("Средние баллы одинаковы.");
     }
 
-    // ==================== ЗАДАНИЕ 1.3 ====================
-
+    // задание 1.3
     private static <T extends Comparables<T>> int compare(T a, T b) {
         return a.compare(b);
     }
@@ -144,7 +142,7 @@ public class Main {
         printStudentResult(demo1, demo2, res);
     }
 
-    // ==================== ЗАДАНИЕ 1.4 ====================
+    // задание 1.4
 
     private static void task1_4() {
         System.out.println("\n===== Задание 1.4 - Сравнимый студент =====");
@@ -160,7 +158,7 @@ public class Main {
         printStudentResult(s1, s2, res);
     }
 
-    // ==================== ЗАДАНИЕ 2.3 ====================
+    // задание 2.3
 
     private static void putOrigin(Box<? super Point3D> box) {
         if (box.isFilled()) {
@@ -193,7 +191,7 @@ public class Main {
         System.out.println("Извлекаем: " + box2.get());
     }
 
-    // ==================== ЗАДАНИЕ 3.1 ====================
+    // задание 3.1
 
     private static void task3_1() {
         System.out.println("\n===== Задание 3.1 (Функция) =====");
@@ -216,7 +214,7 @@ public class Main {
         System.out.println("Максимумы массивов: " + maxs);
     }
 
-    // ==================== ЗАДАНИЕ 3.2 ====================
+    // задание 3.2
 
     private static void task3_2() {
         System.out.println("\n===== Задание 3.2 (Фильтр) =====");
@@ -238,7 +236,7 @@ public class Main {
         for (int[] a : noPositive) System.out.println("  " + Arrays.toString(a));
     }
 
-    // ==================== ЗАДАНИЕ 3.3 ====================
+    // задание 3.3
 
     private static void task3_3() {
         System.out.println("\n===== Задание 3.3 (Сокращение) =====");
@@ -262,7 +260,7 @@ public class Main {
         System.out.println("Сумма пустого списка (без null и ошибок): " + safeSum);
     }
 
-    // ==================== ЗАДАНИЕ 3.4 ====================
+    // задание 3.4
 
     private static void task3_4() {
         System.out.println("\n===== Задание 3.4 (Коллекционирование) =====");
@@ -291,8 +289,7 @@ public class Main {
         System.out.println("Уникальные строки: " + unique);
     }
 
-    // ==================== МЕНЮ ====================
-
+    // меню
     public static void main(String[] args) {
         int choice;
 
